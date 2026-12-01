@@ -8,3 +8,5 @@ cryptography>=43
 anthropic>=2.8
 # App Store Connect: header and search images are flattened to opaque PNGs
 Pillow>=10
+# Database backups: storage uploads (S3, R2, Spaces, B2)
+boto3>=1.35

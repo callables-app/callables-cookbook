@@ -13,6 +13,7 @@ Deploy the whole cookbook as one project, or [just one recipe](#deploy-just-one-
 | [`recipes/seo/`](recipes/seo/) | **SEO toolkit**: Google Search Console, Bing Webmaster Tools and Umami together. A search scorecard, the pages to fix next, a full report on one page, and which pages Google or Bing haven't indexed |
 | [`recipes/app_growth/`](recipes/app_growth/) | **App growth**: App Store Connect and Apple Ads together. Downloads from ads vs organic, every custom product page compared in ads, and keyword ideas for your listing from the searches ads already win |
 | [`recipes/announce/`](recipes/announce/) | **Announce**: post to LinkedIn and X, then email your audience through Resend with links to both posts, in one run (dry run first) |
+| [`recipes/db_backups/`](recipes/db_backups/) | **Database backups**: Postgres dumps encrypted with age on the way to S3, R2, Spaces or B2, with retention, a list, and a 15-minute download link to the latest. Callables only holds the public key |
 | [`invoices/`](invoices/) | Finding the invoices in your Gmail or Outlook: Claude reads the attachments, you get a CSV and a zip of the files. Shared by both mail providers' **Find invoices** |
 
 ## Providers
