@@ -1,0 +1,2 @@
+# Build this recipe on its own: set the project's Folder to recipes/teachable_mailerlite. These folders come along at their repo paths.
+include = ["providers/teachable", "providers/mailerlite"]
