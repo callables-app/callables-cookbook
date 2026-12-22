@@ -1,0 +1,2 @@
+# Used when this is deployed on its own (Folder = recipes/support_refunds). The Callables SDK is installed by the platform.
+requests>=2.32
