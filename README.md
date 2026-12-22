@@ -14,6 +14,7 @@ Deploy the whole cookbook as one project, or [just one recipe](#deploy-just-one-
 | [`recipes/app_growth/`](recipes/app_growth/) | **App growth**: App Store Connect and Apple Ads together. Downloads from ads vs organic, every custom product page compared in ads, and keyword ideas for your listing from the searches ads already win |
 | [`recipes/announce/`](recipes/announce/) | **Announce**: post to LinkedIn and X, then email your audience through Resend with links to both posts, in one run (dry run first) |
 | [`recipes/db_backups/`](recipes/db_backups/) | **Database backups**: Postgres dumps encrypted with age on the way to S3, R2, Spaces or B2, with retention, a list, and a 15-minute download link to the latest. Callables only holds the public key |
+| [`recipes/support_refunds/`](recipes/support_refunds/) | **Support refunds**: just the Stripe refund tool as its own project, so support can refund (capped, under 60 days, with a reason) without a Stripe login |
 | [`invoices/`](invoices/) | Finding the invoices in your Gmail or Outlook: Claude reads the attachments, you get a CSV and a zip of the files. Shared by both mail providers' **Find invoices** |
 
 ## Providers
@@ -33,6 +34,7 @@ Deploy the whole cookbook as one project, or [just one recipe](#deploy-just-one-
 | [`providers/revenuecat/`](providers/revenuecat/) | Your subscription numbers live: the overview, any dashboard chart split and filtered, revenue, customer lookups, and granting or revoking promotional access (dry run first). With the [MCP server](https://callables.app/docs/mcp) it's a RevenueCat MCP |
 | [`providers/umami/`](providers/umami/) | Website analytics from Umami, live: visitors, pages, exit rates, referrers, channels and custom events |
 | [`providers/x/`](providers/x/) | Post to X as yourself (dry run first, with the cost shown). Each person uses their own account |
+| [`providers/stripe/`](providers/stripe/) | Refund Stripe charges without a Stripe login: a refund limit, a reason and note, a 60-day check and dry run first, with a restricted key in secrets. **Refund log** shows who refunded what |
 | [`providers/salesforce/`](providers/salesforce/) | Salesforce automations (coming) |
 
 ## Layout

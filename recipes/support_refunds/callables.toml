@@ -1,0 +1,2 @@
+# Build the support refund tool on its own: set the project's Folder to recipes/support_refunds. providers/stripe comes along at its repo path.
+include = ["providers/stripe"]
